@@ -75,7 +75,7 @@ LIMS/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/vasuyadav6905-hash/LIMS.git
+   git clone https://github.com/vasuyadav6905-hash/LIMSDRDO.git
    cd LIMS
    ```
 
